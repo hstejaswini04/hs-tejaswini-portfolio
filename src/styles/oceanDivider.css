@@ -1,0 +1,276 @@
+
+/* =================================
+   ANIMATED OCEAN DIVIDER
+================================= */
+
+.ocean-divider {
+  position: relative;
+
+  width: 100%;
+  height: 90px;
+
+  margin: 0 auto;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  pointer-events: none;
+  user-select: none;
+
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    black 15%,
+    black 85%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    black 15%,
+    black 85%,
+    transparent 100%
+  );
+}
+
+/* SOFT UNDERWATER ILLUMINATION */
+
+.ocean-divider-glow {
+  position: absolute;
+
+  top: 50%;
+  left: 10%;
+
+  width: 80%;
+  height: 45px;
+
+  transform: translateY(-50%);
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(169, 203, 220, 0.22),
+    rgba(81, 139, 165, 0.08) 45%,
+    transparent 75%
+  );
+
+  filter: blur(12px);
+
+  animation:
+    ocean-divider-breathe
+    7s ease-in-out infinite;
+}
+
+/* COMMON WAVE STYLING */
+
+.ocean-wave-layer {
+  position: absolute;
+
+  left: 0;
+  top: 50%;
+
+  width: 200%;
+  height: 58px;
+
+  margin-top: -29px;
+
+  will-change: transform;
+}
+
+.ocean-wave-layer svg {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: visible;
+}
+
+.ocean-wave-layer path {
+  fill: none;
+
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  vector-effect: non-scaling-stroke;
+}
+
+/* FIRST WAVE */
+
+.ocean-wave-first {
+  animation:
+    ocean-wave-flow
+    12s linear infinite;
+}
+
+.ocean-wave-first path {
+  stroke: #b7d7e7;
+  stroke-width: 1.3px;
+  opacity: 0.75;
+}
+
+/* SECOND WAVE */
+
+.ocean-wave-second {
+  height: 43px;
+  margin-top: -17px;
+
+  animation:
+    ocean-wave-flow
+    17s linear infinite reverse;
+}
+
+.ocean-wave-second path {
+  stroke: #79abc6;
+  stroke-width: 1.5px;
+  opacity: 0.55;
+}
+
+/* THIRD WAVE */
+
+.ocean-wave-third {
+  height: 30px;
+  margin-top: -12px;
+
+  animation:
+    ocean-wave-flow
+    23s linear infinite;
+}
+
+.ocean-wave-third path {
+  stroke: #e7f1f6;
+  stroke-width: 0.8px;
+  opacity: 0.38;
+}
+
+/* MOVING LIGHT REFLECTION */
+
+.ocean-divider-shimmer {
+  position: absolute;
+
+  top: 20%;
+  left: -25%;
+
+  width: 25%;
+  height: 60%;
+
+  background: radial-gradient(
+    ellipse at center,
+    rgba(231, 241, 246, 0.13),
+    transparent 75%
+  );
+
+  filter: blur(15px);
+
+  animation:
+    ocean-divider-reflection
+    10s ease-in-out infinite;
+}
+
+/* REMOVE OLD STATIC SECTION DIVIDERS */
+
+.main-container > .portfolio-section {
+  border-top: none;
+}
+
+/* CONTINUOUS WAVE MOTION */
+
+@keyframes ocean-wave-flow {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ocean-divider-breathe {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@keyframes ocean-divider-reflection {
+  0% {
+    left: -25%;
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.7;
+  }
+
+  80% {
+    opacity: 0.7;
+  }
+
+  100% {
+    left: 100%;
+    opacity: 0;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .ocean-divider {
+    height: 70px;
+  }
+
+  .ocean-wave-layer {
+    width: 300%;
+  }
+
+  @keyframes ocean-wave-flow {
+    from {
+      transform: translateX(0);
+    }
+
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .ocean-divider {
+    height: 55px;
+  }
+
+  .ocean-wave-first {
+    height: 42px;
+    margin-top: -21px;
+  }
+
+  .ocean-wave-second {
+    height: 32px;
+    margin-top: -12px;
+  }
+
+  .ocean-wave-third {
+    height: 22px;
+    margin-top: -8px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .ocean-wave-layer,
+  .ocean-divider-glow,
+  .ocean-divider-shimmer {
+    animation: none !important;
+  }
+
+  .ocean-divider-shimmer {
+    display: none;
+  }
+}

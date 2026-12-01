@@ -1,0 +1,367 @@
+
+/* RESEARCH SECTION */
+
+.research-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 85px 24px;
+  scroll-margin-top: 130px;
+}
+
+.research-section .section-heading {
+  margin-bottom: 35px;
+}
+
+.research-section .section-label {
+  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+}
+
+.research-section .section-heading h2 {
+  font-family: var(--font-editorial);
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.research-introduction {
+  max-width: 720px;
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+/* RESEARCH PAPER */
+
+.research-paper {
+  padding: 36px;
+  border: 1px solid rgba(183, 215, 231, 0.28);
+  border-radius: 20px;
+  background: linear-gradient(
+    145deg,
+    rgba(231, 241, 246, 0.09),
+    rgba(231, 241, 246, 0.025)
+  );
+  backdrop-filter: blur(20px);
+}
+
+.research-paper-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.research-paper-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(183, 215, 231, 0.25);
+  border-radius: 12px;
+  background: rgba(183, 215, 231, 0.08);
+  color: var(--accent);
+}
+
+.research-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1.7;
+  color: var(--accent);
+}
+
+.research-paper h3 {
+  max-width: 950px;
+  font-family: var(--font-heading);
+  font-size: clamp(23px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.research-role {
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.conference-name {
+  margin-top: 18px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.conference-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 25px;
+  margin-top: 16px;
+}
+
+.conference-details span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.conference-details svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.research-summary {
+  max-width: 900px;
+  margin-top: 25px;
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--text-secondary);
+}
+
+/* RESEARCH RESULTS */
+
+.research-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+  margin-top: 30px;
+  padding: 25px 0;
+  border-top: 1px solid rgba(183, 215, 231, 0.18);
+  border-bottom: 1px solid rgba(183, 215, 231, 0.18);
+}
+
+.research-result {
+  min-width: 120px;
+}
+
+.research-result strong {
+  display: block;
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--text-primary);
+}
+
+.research-result span {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* RESEARCH LINKS */
+
+.research-paper-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 25px;
+  margin-top: 25px;
+}
+
+.research-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 11px 16px;
+  border: 1px solid rgba(183, 215, 231, 0.25);
+  border-radius: 8px;
+  background: rgba(231, 241, 246, 0.04);
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 1.5;
+  text-decoration: none;
+  color: var(--accent);
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.research-link:hover {
+  background: rgba(231, 241, 246, 0.12);
+  border-color: rgba(183, 215, 231, 0.5);
+  color: #ffffff;
+}
+
+.research-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* CERTIFICATIONS */
+
+.certifications-section {
+  margin-top: 45px;
+}
+
+.certifications-heading {
+  margin-bottom: 25px;
+}
+
+.certifications-heading h3 {
+  margin-top: 10px;
+  font-family: var(--font-editorial);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.certification-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border: 1px solid rgba(183, 215, 231, 0.24);
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(231, 241, 246, 0.08),
+    rgba(231, 241, 246, 0.025)
+  );
+  backdrop-filter: blur(18px);
+}
+
+.certification-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.certificate-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(183, 215, 231, 0.25);
+  border-radius: 12px;
+  background: rgba(183, 215, 231, 0.07);
+  color: var(--accent);
+}
+
+.gold-icon {
+  border-color: rgba(217, 197, 141, 0.3);
+  background: rgba(217, 197, 141, 0.07);
+  color: #d9c58d;
+}
+
+.certificate-year {
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-secondary);
+}
+
+.certificate-issuer {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.certification-card h4 {
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.certificate-achievement {
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.gold-achievement {
+  color: #d9c58d;
+}
+
+.certificate-description {
+  margin-top: 16px;
+  margin-bottom: 22px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.certificate-footer {
+  margin-top: auto;
+}
+
+.certificate-footer:empty {
+  display: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .research-paper {
+    padding: 26px;
+  }
+
+  .certification-card {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 650px) {
+  .research-section {
+    padding: 65px 20px;
+  }
+
+  .research-paper {
+    padding: 22px;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-results {
+    gap: 25px;
+  }
+
+  .research-result {
+    min-width: 100px;
+  }
+
+  .conference-details {
+    flex-direction: column;
+  }
+
+  .research-paper-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .research-link {
+    transition: none;
+  }
+}

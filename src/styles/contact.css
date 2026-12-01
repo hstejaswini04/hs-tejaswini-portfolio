@@ -1,0 +1,441 @@
+
+/* CONTACT SECTION */
+
+.contact-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 85px 24px 55px;
+  scroll-margin-top: 130px;
+}
+
+.contact-section .section-heading {
+  margin-bottom: 38px;
+}
+
+.contact-section .section-label {
+  margin-bottom: 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+}
+
+.contact-section .section-heading h2 {
+  max-width: 900px;
+  font-family: var(--font-editorial);
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.contact-introduction {
+  max-width: 750px;
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+/* CONTACT LAYOUT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-information,
+.resume-card,
+.opportunity-card {
+  min-width: 0;
+  padding: 30px;
+  border: 1px solid rgba(183, 215, 231, 0.25);
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(231, 241, 246, 0.09),
+    rgba(231, 241, 246, 0.025)
+  );
+  backdrop-filter: blur(20px);
+}
+
+.contact-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  line-height: 1.7;
+  color: var(--accent);
+}
+
+.contact-information h3,
+.resume-card h3,
+.opportunity-card h3 {
+  margin-top: 12px;
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+/* CONTACT INFORMATION */
+
+.contact-items {
+  margin-top: 22px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 19px 0;
+  border-bottom: 1px solid rgba(183, 215, 231, 0.15);
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.contact-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(183, 215, 231, 0.22);
+  border-radius: 11px;
+  background: rgba(183, 215, 231, 0.07);
+  color: var(--accent);
+  transition: background 0.25s ease;
+}
+
+.contact-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-item-label {
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.contact-item-value {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  color: var(--text-primary);
+}
+
+.contact-arrow {
+  flex-shrink: 0;
+  color: var(--accent);
+  transition: transform 0.25s ease;
+}
+
+.contact-clickable:hover .contact-icon {
+  background: rgba(183, 215, 231, 0.17);
+}
+
+.contact-clickable:hover .contact-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* RESUME CARD */
+
+.resume-card {
+  flex: 1;
+}
+
+.resume-icon {
+  width: 64px;
+  height: 64px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  border: 1px solid rgba(183, 215, 231, 0.28);
+  border-radius: 15px;
+  background: rgba(183, 215, 231, 0.08);
+  color: var(--accent);
+}
+
+.resume-description {
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.resume-download,
+.resume-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 17px;
+  border-radius: 9px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.resume-download {
+  border: 1px solid #d5e7ef;
+  background: #d5e7ef;
+  color: #163f59;
+}
+
+.resume-download:hover {
+  background: #edf6fa;
+  transform: translateY(-2px);
+}
+
+.resume-view {
+  border: 1px solid rgba(183, 215, 231, 0.35);
+  background: rgba(231, 241, 246, 0.04);
+  color: var(--text-primary);
+}
+
+.resume-view:hover {
+  background: rgba(231, 241, 246, 0.12);
+  transform: translateY(-2px);
+}
+
+.resume-unavailable {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* OPPORTUNITY CARD */
+
+.opportunity-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.opportunity-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #a9d9bc;
+  box-shadow: 0 0 12px rgba(169, 217, 188, 0.4);
+  animation: opportunity-pulse 3s ease-in-out infinite;
+}
+
+@keyframes opportunity-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 6px rgba(169, 217, 188, 0.25);
+  }
+
+  50% {
+    box-shadow: 0 0 14px rgba(169, 217, 188, 0.65);
+  }
+}
+
+.opportunity-card h3 {
+  font-size: 21px;
+  margin-top: 16px;
+}
+
+.opportunity-card p {
+  margin-top: 13px;
+  font-size: 13px;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+.opportunity-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--accent);
+}
+
+.opportunity-link:hover {
+  color: #ffffff;
+}
+
+/* CLOSING LINE */
+
+.contact-closing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 55px;
+}
+
+.contact-closing-line {
+  flex: 1;
+  max-width: 160px;
+  height: 1px;
+  background: rgba(183, 215, 231, 0.25);
+}
+
+.contact-closing p {
+  font-family: var(--font-editorial);
+  font-size: clamp(19px, 3vw, 25px);
+  font-style: italic;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+/* ACCESSIBILITY */
+
+.contact-clickable:focus-visible,
+.resume-download:focus-visible,
+.resume-view:focus-visible,
+.opportunity-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+/* FINAL FOOTER */
+
+.footer {
+  width: 100%;
+  padding: 28px 24px;
+  border-top: 1px solid rgba(183, 215, 231, 0.15);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-copyright {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.footer-credit {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-information,
+  .resume-card,
+  .opportunity-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .contact-section {
+    padding: 65px 20px 40px;
+  }
+
+  .contact-information,
+  .resume-card,
+  .opportunity-card {
+    padding: 22px;
+  }
+
+  .contact-item {
+    gap: 12px;
+  }
+
+  .contact-item-value {
+    font-size: 13px;
+  }
+
+  .contact-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .resume-actions {
+    flex-direction: column;
+  }
+
+  .resume-download,
+  .resume-view {
+    width: 100%;
+  }
+
+  .contact-closing {
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opportunity-dot {
+    animation: none;
+  }
+
+  .contact-icon,
+  .contact-arrow,
+  .resume-download,
+  .resume-view {
+    transition: none;
+  }
+
+  .contact-clickable:hover .contact-arrow,
+  .resume-download:hover,
+  .resume-view:hover {
+    transform: none;
+  }
+}

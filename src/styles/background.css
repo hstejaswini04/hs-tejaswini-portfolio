@@ -1,0 +1,282 @@
+
+/* =================================
+   LUMINOUS SAPPHIRE OCEAN
+================================= */
+
+.ambient-background {
+  --mouse-x: 65%;
+  --mouse-y: 35%;
+
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  overflow: hidden;
+  pointer-events: none;
+
+  background: linear-gradient(
+    125deg,
+    #103452 0%,
+    #17486c 25%,
+    #215e85 55%,
+    #29789a 80%,
+    #388baa 100%
+  );
+}
+
+/* AMBIENT OCEAN LIGHTS */
+
+.ocean-light {
+  position: absolute;
+  border-radius: 50%;
+
+  filter: blur(95px);
+  will-change: transform;
+}
+
+/* SAPPHIRE LIGHT */
+
+.light-one {
+  width: 85vw;
+  height: 75vh;
+
+  top: -30%;
+  left: -20%;
+
+  background: #438ec9;
+  opacity: 0.38;
+
+  animation:
+    light-drift 22s ease-in-out
+    infinite alternate;
+}
+
+/* LUMINOUS AQUA LIGHT */
+
+.light-two {
+  width: 70vw;
+  height: 80vh;
+
+  top: -15%;
+  right: -25%;
+
+  background: #9edbea;
+  opacity: 0.28;
+
+  animation:
+    light-drift 28s ease-in-out
+    infinite alternate-reverse;
+}
+
+/* TURQUOISE REFLECTION */
+
+.light-three {
+  width: 95vw;
+  height: 70vh;
+
+  bottom: -40%;
+  left: 10%;
+
+  background: #3ba8c5;
+  opacity: 0.38;
+
+  animation:
+    light-drift 25s ease-in-out
+    infinite alternate;
+}
+
+/* FLOWING OCEAN WAVES */
+
+.ocean-waves {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0.85;
+}
+
+.water-wave {
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.wave-one {
+  animation:
+    water-flow 18s ease-in-out
+    infinite alternate;
+}
+
+.wave-two {
+  animation:
+    water-flow 24s ease-in-out
+    infinite alternate-reverse;
+}
+
+.wave-three {
+  animation:
+    water-flow 30s ease-in-out
+    infinite alternate;
+}
+
+/* UNDERWATER LIGHT RAYS */
+
+.ocean-rays {
+  position: absolute;
+
+  top: -40%;
+  right: -15%;
+
+  width: 90%;
+  height: 150%;
+
+  background: conic-gradient(
+    from 145deg at 75% 0%,
+    transparent 0deg,
+    rgba(190, 239, 250, 0.09) 12deg,
+    transparent 25deg,
+    rgba(190, 239, 250, 0.06) 40deg,
+    transparent 55deg,
+    rgba(190, 239, 250, 0.08) 70deg,
+    transparent 90deg
+  );
+
+  filter: blur(22px);
+
+  transform-origin: top right;
+
+  animation:
+    ocean-ray-drift 25s ease-in-out
+    infinite alternate;
+}
+
+/* INTERACTIVE CURSOR ILLUMINATION */
+
+.cursor-light {
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(
+    circle at var(--mouse-x) var(--mouse-y),
+    rgba(190, 239, 250, 0.17),
+    rgba(158, 219, 234, 0.05) 18%,
+    transparent 38%
+  );
+}
+
+/* CONTRAST AND DEPTH */
+
+.ocean-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at 25% 45%,
+      rgba(8, 31, 53, 0.16),
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(8, 31, 53, 0.08),
+      rgba(8, 31, 53, 0.20)
+    );
+}
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes light-drift {
+  0% {
+    transform:
+      translate(0, 0)
+      rotate(-8deg)
+      scale(1);
+  }
+
+  100% {
+    transform:
+      translate(12%, 15%)
+      rotate(10deg)
+      scale(1.12);
+  }
+}
+
+@keyframes water-flow {
+  0% {
+    transform:
+      translate(-5%, 0)
+      scale(1.05);
+  }
+
+  50% {
+    transform:
+      translate(3%, -5%)
+      scale(1.15);
+  }
+
+  100% {
+    transform:
+      translate(8%, 7%)
+      scale(1.2)
+      rotate(5deg);
+  }
+}
+
+@keyframes ocean-ray-drift {
+  0% {
+    transform: rotate(-8deg);
+    opacity: 0.45;
+  }
+
+  100% {
+    transform: rotate(8deg);
+    opacity: 0.85;
+  }
+}
+
+/* =================================
+   MOBILE OPTIMIZATION
+================================= */
+
+@media (max-width: 768px) {
+  .ambient-background {
+    background: linear-gradient(
+      145deg,
+      #103452,
+      #215e85,
+      #29789a
+    );
+  }
+
+  .ocean-light {
+    filter: blur(65px);
+    width: 120vw;
+  }
+
+  .ocean-rays {
+    opacity: 0.5;
+    filter: blur(15px);
+  }
+
+  .cursor-light {
+    display: none;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .ocean-light,
+  .water-wave,
+  .ocean-rays {
+    animation: none;
+  }
+
+  .cursor-light {
+    display: none;
+  }
+}

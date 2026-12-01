@@ -1,0 +1,197 @@
+
+/* =================================
+   CINEMATIC HERO ANIMATIONS
+================================= */
+
+/* NAME REVEAL */
+
+.hero-name-reveal {
+  overflow: hidden;
+  padding-bottom: 8px;
+}
+
+/* ANIMATED LIGHT DIVIDER */
+
+.hero-light-line {
+  position: relative;
+
+  width: 145px;
+  height: 1px;
+
+  margin: 22px 0;
+
+  transform-origin: left center;
+
+  background: linear-gradient(
+    90deg,
+    rgba(244, 250, 255, 0.95),
+    rgba(158, 219, 234, 0.55),
+    transparent
+  );
+}
+
+.hero-light-line::before {
+  content: '';
+
+  position: absolute;
+  top: -2px;
+  left: 0;
+
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #f4faff;
+
+  box-shadow:
+    0 0 8px #cdeaf5,
+    0 0 16px #9edbea;
+}
+
+/* AVAILABILITY BADGE REFLECTION */
+
+.hero .availability {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero .availability::after {
+  content: '';
+
+  position: absolute;
+
+  top: -50%;
+  left: -60%;
+
+  width: 30%;
+  height: 200%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(244, 250, 255, 0.16),
+    transparent
+  );
+
+  transform: rotate(25deg);
+
+  pointer-events: none;
+
+  animation:
+    hero-glass-reflection
+    7s ease-in-out infinite;
+}
+
+/* GLASS BUTTON REFLECTIONS */
+
+.hero-actions .primary-button,
+.hero-actions .secondary-button,
+.hero-actions .social-button {
+  position: relative;
+  overflow: hidden;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hero-actions .primary-button::before,
+.hero-actions .secondary-button::before,
+.hero-actions .social-button::before {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 80%
+  );
+
+  transform: translateX(-130%);
+
+  transition: transform 0.7s ease;
+
+  pointer-events: none;
+}
+
+.hero-actions .primary-button:hover::before,
+.hero-actions .secondary-button:hover::before,
+.hero-actions .social-button:hover::before {
+  transform: translateX(130%);
+}
+
+.hero-actions .secondary-button:hover,
+.hero-actions .social-button:hover {
+  border-color: rgba(244, 250, 255, 0.5);
+
+  background: rgba(244, 250, 255, 0.13);
+
+  box-shadow:
+    0 8px 25px rgba(8, 31, 53, 0.12);
+}
+
+/* SCROLL INDICATOR */
+
+.hero-scroll-arrow {
+  animation:
+    hero-scroll-float
+    2.8s ease-in-out infinite;
+}
+
+/* ANIMATION KEYFRAMES */
+
+@keyframes hero-glass-reflection {
+  0%,
+  35% {
+    left: -60%;
+  }
+
+  70%,
+  100% {
+    left: 140%;
+  }
+}
+
+@keyframes hero-scroll-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media (max-width: 768px) {
+  .hero-light-line {
+    width: 110px;
+    margin: 18px 0;
+  }
+
+  .hero-name-reveal {
+    padding-bottom: 5px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .availability::after,
+  .hero-scroll-arrow {
+    animation: none;
+  }
+
+  .hero-actions .primary-button::before,
+  .hero-actions .secondary-button::before,
+  .hero-actions .social-button::before {
+    display: none;
+  }
+}
