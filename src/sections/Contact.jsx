@@ -8,7 +8,6 @@ import {
 
 import {
   Mail,
-  Phone,
   GitBranch,
   BriefcaseBusiness,
   MapPin,
@@ -26,13 +25,6 @@ const contactDetails = [
     value: 'hs.tejaswini04@gmail.com',
     href: 'mailto:hs.tejaswini04@gmail.com',
     icon: Mail
-  },
-  {
-    id: 'phone',
-    label: 'Phone',
-    value: '+91 63609 54356',
-    href: 'tel:+916360954356',
-    icon: Phone
   },
   {
     id: 'linkedin',
@@ -65,13 +57,11 @@ function ContactItem({ item }) {
 
   const content = (
     <>
-
       <div className="contact-icon">
         <Icon size={22} strokeWidth={1.6} />
       </div>
 
       <div className="contact-item-content">
-
         <p className="contact-item-label">
           {item.label}
         </p>
@@ -79,7 +69,6 @@ function ContactItem({ item }) {
         <p className="contact-item-value">
           {item.value}
         </p>
-
       </div>
 
       {item.href && (
@@ -88,7 +77,6 @@ function ContactItem({ item }) {
           className="contact-arrow"
         />
       )}
-
     </>
   );
 
@@ -174,12 +162,10 @@ export default function Contact() {
       id="contact"
       className="contact-section"
     >
-
       <motion.div
         className="section-heading"
         {...reveal}
       >
-
         <p className="section-label">
           05 / GET IN TOUCH
         </p>
@@ -194,16 +180,13 @@ export default function Contact() {
           my technical skills, contribute to meaningful
           projects and grow as an engineer.
         </p>
-
       </motion.div>
 
       <div className="contact-grid">
-
         <motion.div
           className="contact-information glass"
           {...reveal}
         >
-
           <p className="contact-eyebrow">
             CONTACT INFORMATION
           </p>
@@ -211,25 +194,20 @@ export default function Contact() {
           <h3>Let's connect.</h3>
 
           <div className="contact-items">
-
             {contactDetails.map((item) => (
               <ContactItem
                 key={item.id}
                 item={item}
               />
             ))}
-
           </div>
-
         </motion.div>
 
         <div className="contact-right">
-
           <motion.article
             className="resume-card glass"
             {...reveal}
           >
-
             <div className="resume-icon">
               <FileText
                 size={34}
@@ -250,9 +228,7 @@ export default function Contact() {
             </p>
 
             {resumeAvailable ? (
-
               <div className="resume-actions">
-
                 <a
                   href={resumePath}
                   download="HS_Tejaswini_Resume.pdf"
@@ -271,33 +247,25 @@ export default function Contact() {
                   View Resume
                   <ArrowUpRight size={17} />
                 </a>
-
               </div>
-
             ) : (
-
               <p className="resume-unavailable">
                 Please contact me for a copy of
                 my resume.
               </p>
-
             )}
-
           </motion.article>
 
           <motion.article
             className="opportunity-card glass"
             {...reveal}
           >
-
             <div className="opportunity-status">
-
               <span className="opportunity-dot" />
 
               <span>
                 Open to opportunities
               </span>
-
             </div>
 
             <h3>Ready for the next chapter.</h3>
@@ -316,18 +284,14 @@ export default function Contact() {
               Start a conversation
               <ArrowUpRight size={16} />
             </a>
-
           </motion.article>
-
         </div>
-
       </div>
 
       <motion.div
         className="contact-closing"
         {...reveal}
       >
-
         <span className="contact-closing-line" />
 
         <p>
@@ -335,9 +299,7 @@ export default function Contact() {
         </p>
 
         <span className="contact-closing-line" />
-
       </motion.div>
-
     </section>
   );
 }
