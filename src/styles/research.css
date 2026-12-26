@@ -365,3 +365,35 @@
     transition: none;
   }
 }
+
+/* Certificate completion date */
+
+.certificate-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.78rem;
+  color: inherit;
+  opacity: 0.75;
+  margin: 8px 0 12px;
+}
+
+.certificate-date svg {
+  flex-shrink: 0;
+}
+
+/* Consistent certificate card alignment */
+
+.certification-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.certificate-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+}

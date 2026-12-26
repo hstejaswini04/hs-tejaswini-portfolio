@@ -12,7 +12,8 @@ import {
   CalendarDays,
   MapPin,
   ArrowUpRight,
-  FileText
+  FileText,
+  ShieldCheck
 } from 'lucide-react';
 
 import '../styles/research.css';
@@ -41,6 +42,47 @@ const certifications = [
     gold: false,
     certificate:
       '/documents/certificates/nptel-software-testing.pdf'
+  },
+  {
+    id: 'aws-cloud',
+    title: 'AWS Cloud Practitioner Essentials',
+    issuer: 'AWS Training & Certification',
+    year: '2026',
+    date: '26 December 2026',
+    achievement: 'Certificate of Completion',
+    description:
+      'Foundational knowledge of cloud computing, AWS services, cloud security, pricing and shared responsibility.',
+    gold: false,
+    certificate:
+      '/documents/certificates/aws-cloud-practitioner-essentials.pdf'
+  },
+  {
+    id: 'sql-intermediate',
+    title: 'SQL (Intermediate)',
+    issuer: 'HackerRank',
+    year: '2026',
+    date: '22 December 2026',
+    achievement: 'Skill Certification',
+    description:
+      'Relational database querying, SQL joins, subqueries, aggregations and intermediate SQL problem-solving.',
+    gold: false,
+    certificate:
+      '/documents/certificates/hackerrank-sql-intermediate.pdf'
+  },
+  {
+    id: 'ibm-cybersecurity',
+    title: 'Cybersecurity Fundamentals',
+    issuer: 'IBM SkillsBuild',
+    year: '2026',
+    date: '23 December 2026',
+    achievement: 'Digital Credential',
+    description:
+      'Cybersecurity principles, threat identification, security controls, risk management and data protection.',
+    gold: false,
+    certificate:
+      '/documents/certificates/ibm-cybersecurity-fundamentals.pdf',
+    verification:
+      'https://www.credly.com/badges/0c0f3cb4-eddf-4fb6-b794-3506a2a0d271'
   }
 ];
 
@@ -128,6 +170,13 @@ function CertificationCard({ certification }) {
         {certification.achievement}
       </p>
 
+      {certification.date && (
+        <p className="certificate-date">
+          <CalendarDays size={14} />
+          {certification.date}
+        </p>
+      )}
+
       <p className="certificate-description">
         {certification.description}
       </p>
@@ -137,6 +186,19 @@ function CertificationCard({ certification }) {
         <CertificateLink
           path={certification.certificate}
         />
+
+        {certification.verification && (
+          <a
+            href={certification.verification}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="research-link"
+          >
+            <ShieldCheck size={16} />
+            Verify Credential
+            <ArrowUpRight size={14} />
+          </a>
+        )}
 
       </div>
 
