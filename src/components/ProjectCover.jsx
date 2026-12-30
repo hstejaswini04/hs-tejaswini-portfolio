@@ -17,7 +17,11 @@ import {
   Network,
   ArrowRight,
   Bot,
-  Layers
+  Layers,
+  Users,
+  Radio,
+  ListTodo,
+  ClipboardCheck
 } from 'lucide-react';
 
 import '../styles/projectCover.css';
@@ -42,7 +46,6 @@ function ToothIcon({
       strokeLinejoin="round"
       aria-hidden="true"
     >
-
       <path
         d="
           M32 12
@@ -60,7 +63,6 @@ function ToothIcon({
       />
 
       <path d="M23 13 Q32 20 41 13" />
-
     </svg>
   );
 }
@@ -85,7 +87,6 @@ function LungIcon({
       strokeLinejoin="round"
       aria-hidden="true"
     >
-
       {/* LEFT LUNG */}
 
       <path
@@ -156,57 +157,87 @@ function LungIcon({
         strokeWidth="1"
         strokeDasharray="2 2"
       />
-
     </svg>
   );
 }
 
 /* =================================
    PROJECT COVER DESIGNS
+   Mapped using permanent project IDs
 ================================= */
 
-const coverDesigns = [
-  {
+const coverDesigns = {
+
+  'encrypted-traffic': {
     left: Network,
     center: ShieldCheck,
     right: LockKeyhole
   },
-  {
+
+  'lung-nodule': {
     left: ScanLine,
     center: LungIcon,
     right: Brain
   },
-  {
+
+  'cmm-dashboard': {
     left: ScanLine,
     center: Monitor,
     right: BarChart3
   },
-  {
+
+  'dental-appointment': {
     left: CalendarDays,
     center: ToothIcon,
     right: Monitor
   },
-  {
+
+  'secure-file-sharing': {
     left: FileText,
     center: LockKeyhole,
     right: Laptop
   },
-  {
+
+  'rag-chatbot': {
     left: FileText,
     center: Bot,
     right: MessageSquare
   },
-  {
+
+  'ecommerce-analysis': {
     left: Database,
     center: Layers,
     right: BarChart3
   },
-  {
+
+  'adhd-prediction': {
     left: Activity,
     center: Brain,
     right: Network
+  },
+
+  'connectflow': {
+    left: Users,
+    center: MessageSquare,
+    right: Radio
+  },
+
+  'taskflow': {
+    left: ListTodo,
+    center: ClipboardCheck,
+    right: BarChart3
   }
-];
+};
+
+/* =================================
+   DEFAULT PROJECT COVER
+================================= */
+
+const defaultCover = {
+  left: FileText,
+  center: Monitor,
+  right: Layers
+};
 
 /* =================================
    PROJECT COVER COMPONENT
@@ -215,10 +246,8 @@ const coverDesigns = [
 export default function ProjectCover({ project }) {
   const gradientId = useId();
 
-  const index = Number(project.number) - 1;
-
   const design =
-    coverDesigns[index] || coverDesigns[0];
+    coverDesigns[project.id] || defaultCover;
 
   const LeftIcon = design.left;
   const CenterIcon = design.center;
@@ -243,9 +272,7 @@ export default function ProjectCover({ project }) {
         viewBox="0 0 600 180"
         preserveAspectRatio="none"
       >
-
         <defs>
-
           <linearGradient id={gradientId}>
 
             <stop
@@ -267,7 +294,6 @@ export default function ProjectCover({ project }) {
             />
 
           </linearGradient>
-
         </defs>
 
         <path
@@ -291,21 +317,17 @@ export default function ProjectCover({ project }) {
       <div className="project-cover-visual">
 
         <div className="project-cover-side">
-
           <LeftIcon
             size={26}
             strokeWidth={1.3}
           />
-
         </div>
 
         <div className="project-cover-connector">
-
           <ArrowRight
             size={17}
             strokeWidth={1.2}
           />
-
         </div>
 
         <div className="project-cover-center">
@@ -320,21 +342,17 @@ export default function ProjectCover({ project }) {
         </div>
 
         <div className="project-cover-connector">
-
           <ArrowRight
             size={17}
             strokeWidth={1.2}
           />
-
         </div>
 
         <div className="project-cover-side">
-
           <RightIcon
             size={26}
             strokeWidth={1.3}
           />
-
         </div>
 
       </div>

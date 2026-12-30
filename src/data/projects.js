@@ -10,8 +10,11 @@ export const projects = [
     description:
       'A machine learning system that identifies malicious DNS-over-HTTPS traffic using network flow characteristics without decrypting packet contents.',
     technologies: [
-      'Python', 'Scikit-learn', 'Machine Learning',
-      'DoH', 'Streamlit'
+      'Python',
+      'Scikit-learn',
+      'Machine Learning',
+      'DoH',
+      'Streamlit'
     ],
     architecture: [
       'Encrypted DoH Traffic',
@@ -29,7 +32,10 @@ export const projects = [
     contribution:
       'Dataset analysis, preprocessing, model development, evaluation and dashboard implementation.',
     metrics: [
-      { value: '28', label: 'Common traffic features' }
+      {
+        value: '28',
+        label: 'Common traffic features'
+      }
     ],
     outcome:
       'A deployed machine learning dashboard for analyzing and classifying encrypted network traffic.',
@@ -47,46 +53,8 @@ export const projects = [
   },
 
   {
-    id: 'lung-nodule',
-    number: '02',
-    category: 'AI & ML',
-    type: 'Research Project',
-    title: 'Lung Nodule Segmentation',
-    subtitle: 'Autoencoder-initialized 3D Attention U-Net',
-    description:
-      'A deep learning approach to segment lung nodules from volumetric CT images using self-supervised feature learning and attention-based segmentation.',
-    technologies: [
-      'Python', 'PyTorch', 'Deep Learning',
-      '3D Attention U-Net', 'Transfer Learning',
-      'Medical Imaging'
-    ],
-    architecture: [
-      'LIDC-IDRI CT Images',
-      '3D Preprocessing',
-      'Autoencoder Pretraining',
-      '3D Attention U-Net',
-      'Segmentation Mask'
-    ],
-    highlights: [
-      'Volumetric CT image processing.',
-      'Self-supervised 3D autoencoder pretraining.',
-      'Feature transfer to the segmentation network.',
-      'Focal Tversky Loss for class imbalance.'
-    ],
-    contribution:
-      'Contributed to model development, training, evaluation and research paper preparation.',
-    metrics: [
-      { value: '89.5%', label: 'Dice score' },
-      { value: '96.2%', label: 'Sensitivity' }
-    ],
-    outcome:
-      'Research presented at the International Conference on Computer Vision and Robotics, NIT Goa.',
-    links: []
-  },
-
-  {
     id: 'cmm-dashboard',
-    number: '03',
+    number: '02',
     category: 'Software',
     type: 'Industry Project',
     title: 'Smart CMM Monitoring & Reporting Dashboard',
@@ -94,8 +62,11 @@ export const projects = [
     description:
       'An industry-oriented web application developed for DANA to streamline Coordinate Measuring Machine inspection monitoring, reporting and historical data analysis.',
     technologies: [
-      'Django', 'PostgreSQL', 'Cloudinary',
-      'Web Development', 'Data Visualization'
+      'Django',
+      'PostgreSQL',
+      'Cloudinary',
+      'Web Development',
+      'Data Visualization'
     ],
     architecture: [
       'Inspection Records',
@@ -122,8 +93,153 @@ export const projects = [
   },
 
   {
-    id: 'dental-appointment',
+    id: 'connectflow',
+    number: '03',
+    category: 'Software',
+    type: 'Full-Stack Development',
+    title: 'ConnectFlow',
+    subtitle: 'Real-time communication platform',
+    description:
+      'A full-stack messaging application supporting real-time conversations and collaborative communication.',
+    technologies: [
+      'React.js',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Socket.IO',
+      'JWT'
+    ],
+    architecture: [
+      'React Frontend',
+      'REST API & Socket.IO',
+      'Authentication & Messaging Services',
+      'MongoDB'
+    ],
+    highlights: [
+      'Real-time messaging and group conversations.',
+      'Message reactions, replies and pinned messages.',
+      'Media sharing and voice messages.',
+      'Authenticated communication and connection recovery.'
+    ],
+    contribution:
+      'Full-stack implementation, real-time messaging workflows and integration testing.',
+    metrics: [
+      {
+        value: '16/16',
+        label: 'Backend integration tests passed'
+      }
+    ],
+    outcome:
+      'A functional real-time communication application with automated backend integration tests.',
+    links: [
+      {
+        label: 'Source Code',
+        url: 'https://github.com/hstejaswini04/ConnectFlow'
+      },
+      {
+        label: 'Live Demo',
+        url: 'https://connectflow-hst.vercel.app/'
+      }
+    ]
+  },
+
+  {
+    id: 'taskflow',
     number: '04',
+    category: 'Software',
+    type: 'Full-Stack Development',
+    title: 'TaskFlow',
+    subtitle: 'Task and category management',
+    description:
+      'A full-stack productivity application for organizing tasks, managing categories and tracking progress in private user workspaces.',
+    technologies: [
+      'React.js',
+      'Vite',
+      'Node.js',
+      'Express.js',
+      'MongoDB Atlas',
+      'JWT',
+      'REST APIs'
+    ],
+    architecture: [
+      'React Frontend',
+      'Express REST API',
+      'JWT Authentication',
+      'MongoDB Atlas'
+    ],
+    highlights: [
+      'Private workspaces with task and category management.',
+      'Filtering by status, priority and due date.',
+      'Progress statistics, grid and list views, and theme customization.',
+      'Protected APIs with Helmet, CORS and rate limiting.'
+    ],
+    contribution:
+      'Frontend and backend implementation, database integration, authentication and deployment.',
+    metrics: [],
+    outcome:
+      'A deployed task management application with personalized workspaces.',
+    links: [
+      {
+        label: 'Source Code',
+        url: 'https://github.com/hstejaswini04/TaskFlow'
+      },
+      {
+        label: 'Live Demo',
+        url: 'https://taskflow-hst.vercel.app/'
+      }
+    ]
+  },
+
+  {
+    id: 'lung-nodule',
+    number: '05',
+    category: 'AI & ML',
+    type: 'Research Project',
+    title: 'Lung Nodule Segmentation',
+    subtitle: 'Autoencoder-initialized 3D Attention U-Net',
+    description:
+      'A deep learning approach to segment lung nodules from volumetric CT images using self-supervised feature learning and attention-based segmentation.',
+    technologies: [
+      'Python',
+      'PyTorch',
+      'Deep Learning',
+      '3D Attention U-Net',
+      'Transfer Learning',
+      'Medical Imaging'
+    ],
+    architecture: [
+      'LIDC-IDRI CT Images',
+      '3D Preprocessing',
+      'Autoencoder Pretraining',
+      '3D Attention U-Net',
+      'Segmentation Mask'
+    ],
+    highlights: [
+      'Volumetric CT image processing.',
+      'Self-supervised 3D autoencoder pretraining.',
+      'Feature transfer to the segmentation network.',
+      'Focal Tversky Loss for class imbalance.'
+    ],
+    contribution:
+      'Contributed to model development, training, evaluation and research paper preparation.',
+    metrics: [
+      {
+        value: '89.5%',
+        label: 'Dice score'
+      },
+      {
+        value: '96.2%',
+        label: 'Sensitivity'
+      }
+    ],
+    outcome:
+      'Research presented at the International Conference on Computer Vision and Robotics, NIT Goa.',
+    links: []
+  },
+
+  {
+    id: 'dental-appointment',
+    number: '06',
     category: 'Software',
     type: 'Full-Stack Development',
     title: 'Dental Appointment Management System',
@@ -131,8 +247,12 @@ export const projects = [
     description:
       'A full-stack web application that simplifies dental appointment booking, clinic administration and patient communication through automated SMS services.',
     technologies: [
-      'React.js', 'Node.js', 'Express.js',
-      'SQL', 'Twilio', 'REST APIs'
+      'React.js',
+      'Node.js',
+      'Express.js',
+      'SQL',
+      'Twilio',
+      'REST APIs'
     ],
     architecture: [
       'Patient / Admin',
@@ -166,7 +286,7 @@ export const projects = [
 
   {
     id: 'secure-file-sharing',
-    number: '05',
+    number: '07',
     category: 'Security',
     type: 'Applied Cryptography',
     title: 'Secure File Sharing Using Hybrid Cryptography',
@@ -174,8 +294,12 @@ export const projects = [
     description:
       'A secure file sharing application combining symmetric and asymmetric cryptography to protect files during remote transfer between computers.',
     technologies: [
-      'Python', 'AES-256-GCM', 'RSA',
-      'SHA-256', 'FastAPI', 'Streamlit',
+      'Python',
+      'AES-256-GCM',
+      'RSA',
+      'SHA-256',
+      'FastAPI',
+      'Streamlit',
       'Tailscale'
     ],
     architecture: [
@@ -193,8 +317,14 @@ export const projects = [
       'Automatic receiver-side file decryption.'
     ],
     metrics: [
-      { value: '256-bit', label: 'AES key size' },
-      { value: '2048-bit', label: 'RSA key size' }
+      {
+        value: '256-bit',
+        label: 'AES key size'
+      },
+      {
+        value: '2048-bit',
+        label: 'RSA key size'
+      }
     ],
     outcome:
       'Demonstrated encrypted file transfer and recovery between separate computers.',
@@ -203,7 +333,7 @@ export const projects = [
 
   {
     id: 'rag-chatbot',
-    number: '06',
+    number: '08',
     category: 'AI & ML',
     type: 'Generative AI',
     title: 'RAG-Based Academic AI Chatbot',
@@ -211,8 +341,10 @@ export const projects = [
     description:
       'A retrieval-augmented generation chatbot designed to provide context-aware responses using external knowledge sources.',
     technologies: [
-      'Python', 'LangGraph',
-      'RAG', 'Large Language Models'
+      'Python',
+      'LangGraph',
+      'RAG',
+      'Large Language Models'
     ],
     architecture: [
       'Knowledge Sources',
@@ -234,7 +366,7 @@ export const projects = [
 
   {
     id: 'ecommerce-analysis',
-    number: '07',
+    number: '09',
     category: 'Data Engineering',
     type: 'ETL & Business Analytics',
     title: 'E-Commerce Sales Data Analysis',
@@ -242,9 +374,11 @@ export const projects = [
     description:
       'An end-to-end ETL pipeline using Informatica Cloud Data Integration to transform e-commerce transaction records into actionable business insights.',
     technologies: [
-      'Informatica IICS', 'ETL',
+      'Informatica IICS',
+      'ETL',
       'Cloud Data Integration',
-      'Data Transformation', 'CSV'
+      'Data Transformation',
+      'CSV'
     ],
     architecture: [
       'E-Commerce CSV',
@@ -261,8 +395,14 @@ export const projects = [
       'Sales ranking and business KPI generation.'
     ],
     metrics: [
-      { value: '8', label: 'Business KPIs' },
-      { value: '7', label: 'Transformation types' }
+      {
+        value: '8',
+        label: 'Business KPIs'
+      },
+      {
+        value: '7',
+        label: 'Transformation types'
+      }
     ],
     outcome:
       'Structured analytical outputs supporting revenue analysis, product evaluation and data privacy.',
@@ -271,7 +411,7 @@ export const projects = [
 
   {
     id: 'adhd-prediction',
-    number: '08',
+    number: '10',
     category: 'AI & ML',
     type: 'WiDS Datathon 2025',
     title: 'ADHD & Gender Prediction',
@@ -279,8 +419,12 @@ export const projects = [
     description:
       'A machine learning project investigating ADHD and sex classification using functional brain connectivity, behavioral and demographic data from the WiDS Datathon 2025.',
     technologies: [
-      'Python', 'XGBoost', 'Scikit-learn',
-      'Optuna', 'SMOTE', 'EDA'
+      'Python',
+      'XGBoost',
+      'Scikit-learn',
+      'Optuna',
+      'SMOTE',
+      'EDA'
     ],
     architecture: [
       'Multimodal Dataset',
@@ -297,8 +441,14 @@ export const projects = [
       'Sex prediction probabilities used as an ADHD model feature.'
     ],
     metrics: [
-      { value: '19,000+', label: 'Connectome features' },
-      { value: '96%', label: 'Reported ADHD recall' }
+      {
+        value: '19,000+',
+        label: 'Connectome features'
+      },
+      {
+        value: '96%',
+        label: 'Reported ADHD recall'
+      }
     ],
     outcome:
       'An experimental classification pipeline developed for the WiDS Datathon 2025.',

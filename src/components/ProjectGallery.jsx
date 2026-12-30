@@ -11,6 +11,18 @@ import {
 import { projectMedia } from '../data/projectMedia';
 import '../styles/projectGallery.css';
 
+/* =================================
+   CUSTOM MEDIA FOLDERS
+================================= */
+
+const mediaFolders = {
+  connectflow: 'connectflow - Copy'
+};
+
+/* =================================
+   GALLERY CONTENT
+================================= */
+
 function GalleryContent({ projectId, images }) {
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -20,7 +32,9 @@ function GalleryContent({ projectId, images }) {
   const activeImage = images[activeIndex];
 
   function imagePath(image) {
-    return `${import.meta.env.BASE_URL}images/projects/${projectId}/${image.file}`;
+    const folder = mediaFolders[projectId] || projectId;
+
+    return `${import.meta.env.BASE_URL}images/projects/${encodeURIComponent(folder)}/${encodeURIComponent(image.file)}`;
   }
 
   function previousImage() {
@@ -307,6 +321,10 @@ function GalleryContent({ projectId, images }) {
     </section>
   );
 }
+
+/* =================================
+   PROJECT GALLERY
+================================= */
 
 export default function ProjectGallery({ projectId }) {
   const images = projectMedia[projectId] || [];

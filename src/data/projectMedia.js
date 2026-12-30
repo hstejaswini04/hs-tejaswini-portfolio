@@ -1,5 +1,120 @@
 
 export const projectMedia = {
+
+  /* =================================
+     CONNECTFLOW
+  ================================= */
+
+  'connectflow': [
+    {
+      file: 'cf1.jpeg',
+      title: 'User Authentication',
+      description:
+        'Sign-in interface supporting authentication using an email address or username.'
+    },
+    {
+      file: 'cf2.jpeg',
+      title: 'Password Recovery',
+      description:
+        'Password recovery interface with verification code and password validation.'
+    },
+    {
+      file: 'cf3.jpeg',
+      title: 'Password Reset Email',
+      description:
+        'Automated email notification containing a time-limited password recovery code.'
+    },
+    {
+      file: 'cf4.jpeg',
+      title: 'Account Registration',
+      description:
+        'User registration interface with username, email and password validation.'
+    },
+    {
+      file: 'cf5.jpeg',
+      title: 'Profile Management',
+      description:
+        'Personalized account settings, profile picture management and user information.'
+    },
+    {
+      file: 'cf6.jpeg',
+      title: 'Connection Management',
+      description:
+        'Username-based user discovery, connection requests, contact management and blocking controls.'
+    },
+    {
+      file: 'cf7.jpeg',
+      title: 'Real-Time Messaging',
+      description:
+        'Interactive messaging workspace with conversation navigation, message replies and communication controls.'
+    },
+    {
+      file: 'cf8.jpeg',
+      title: 'Invite Friends',
+      description:
+        'Invitation interface for connecting additional users to the communication platform.'
+    }
+  ],
+
+  /* =================================
+     TASKFLOW
+  ================================= */
+
+  'taskflow': [
+    {
+      file: '1.jpeg',
+      title: 'Application Showcase 01',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '2.jpeg',
+      title: 'Application Showcase 02',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '3.jpeg',
+      title: 'Application Showcase 03',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '4.jpeg',
+      title: 'Application Showcase 04',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '5.jpeg',
+      title: 'Application Showcase 05',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '6.jpeg',
+      title: 'Application Showcase 06',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '7.jpeg',
+      title: 'Application Showcase 07',
+      description:
+        'Screenshot of the TaskFlow application.'
+    },
+    {
+      file: '8.jpeg',
+      title: 'Application Showcase 08',
+      description:
+        'Screenshot of the TaskFlow application.'
+    }
+  ],
+
+  /* =================================
+     LUNG NODULE SEGMENTATION
+  ================================= */
+
   'lung-nodule': [
     {
       file: 'segmentation-masks.png',
@@ -21,6 +136,10 @@ export const projectMedia = {
     }
   ],
 
+  /* =================================
+     CMM DASHBOARD
+  ================================= */
+
   'cmm-dashboard': [
     {
       file: 'operator-dashboard.png',
@@ -41,6 +160,10 @@ export const projectMedia = {
         'Architecture of the industrial monitoring and reporting system.'
     }
   ],
+
+  /* =================================
+     DENTAL APPOINTMENT SYSTEM
+  ================================= */
 
   'dental-appointment': [
     {
@@ -69,6 +192,10 @@ export const projectMedia = {
     }
   ],
 
+  /* =================================
+     SECURE FILE SHARING
+  ================================= */
+
   'secure-file-sharing': [
     {
       file: 'system-architecture.png',
@@ -90,6 +217,10 @@ export const projectMedia = {
     }
   ],
 
+  /* =================================
+     E-COMMERCE DATA ANALYSIS
+  ================================= */
+
   'ecommerce-analysis': [
     {
       file: 'etl-workflow.png',
@@ -110,6 +241,10 @@ export const projectMedia = {
         'Aggregation workflow for business analytics.'
     }
   ],
+
+  /* =================================
+     ADHD PREDICTION
+  ================================= */
 
   'adhd-prediction': [
     {
