@@ -16,7 +16,7 @@ const interests = [
 
 const academics = [
   {
-    score: '7.76',
+    score: '7.87',
     label: 'Bachelor of Engineering',
     institution: 'KLE Technological University, Hubballi',
     branch: 'Computer Science and Engineering',
